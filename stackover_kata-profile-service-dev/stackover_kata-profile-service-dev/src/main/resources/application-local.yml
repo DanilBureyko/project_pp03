@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${DB_BASE:jdbc:postgresql}://${DB_SERVER:localhost}:${DB_PORT:5433}/${DB_NAME:stackover_db}
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:Str0ngPass!2024}
+  jpa:
+    hibernate:
+      ddl-auto: ${HIBERNATE_DDL:validate}
+
+
+  liquibase:
+    enabled: true
