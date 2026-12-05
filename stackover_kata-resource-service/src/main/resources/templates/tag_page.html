@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags - StackOverflow</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Стили для тегов -->
+    <style>
+        .custom-tag {
+            background-color: #343a40;
+            color: #ffffff;
+            padding: 0.4em 0.6em;
+            border-radius: 0.25rem;
+            font-size: 0.85em;
+            text-decoration: none;
+            display: inline-block;
+            transition: background-color 0.2s ease;
+        }
+
+        .custom-tag:hover {
+            background-color: #23272b;
+            color: white;
+            text-decoration: none;
+        }
+
+        /* 1. Обычные номера страниц и кнопки Previous/Next */
+        .page-link {
+            color: #343a40; /* Темно-серый текст */
+            background-color: #ffffff; /* Белый фон */
+            border-color: #dee2e6; /* Светло-серая рамка */
+        }
+
+        /* 2. При наведении мышки на номер страницы */
+        .page-link:hover {
+            color: #ffffff; /* Белый текст */
+            background-color: #343a40; /* Темно-серый фон */
+            border-color: #343a40; /* Темно-серая рамка */
+        }
+
+        /* 3. Активная (текущая) страница */
+        .page-item.active .page-link {
+            color: #ffffff;
+            background-color: #343a40; /* Темно-серый фон */
+            border-color: #343a40;
+        }
+
+        /* 4. Неактивная кнопка (например, "Previous", когда мы на 1-й странице) */
+        .page-item.disabled .page-link {
+            color: #adb5bd; /* Бледно-серый текст */
+            background-color: #f8f9fa; /* Очень светлый фон */
+            border-color: #dee2e6;
+            cursor: not-allowed; /* Курсор "запрещено" */
+        }
+    </style>
+</head>
+<body>
+<!-- ПЕРВЫЙ тег в body - обязательно container -->
+<div class="container">
+
+    <!-- Здесь header -->
+    <div id="header-placeholder"></div>
+
+    <div class="row mt-4">
+        <!-- Здесь sidebar -->
+        <div id="sidebar-placeholder" class="col-md-2">
+            <!-- оставляем пустым пока не реализован -->
+        </div>
+
+        <!-- Основной контент страницы -->
+        <div class="col-md-10">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h1>Tags</h1>
+                <button class="custom-tag">Ask a question</button>
+            </div>
+
+            <p class="text-muted mb-4">
+                A tag is a keyword or label that categorizes your question with other, similar questions.
+                Using the right tags makes it easier for others to find and answer your question.
+            </p>
+
+            <div class="d-flex justify-content-between mb-3">
+                <span class="text-muted">345,678 tags</span>
+                <div>
+                    <button class="btn btn-outline-secondary btn-sm">Newest</button>
+                    <button class="btn btn-outline-secondary btn-sm">Name</button>
+                    <button class="btn btn-outline-secondary btn-sm">Popular</button>
+                </div>
+            </div>
+
+            <!-- Сетка тегов -->
+            <div class="row">
+                <!-- Карточка тега 1 -->
+                <div class="col-md-4 mb-3">
+                    <div class="border rounded p-3">
+                        <div class="mb-2">
+                            <a href="/questions/tagged/javascript" class="custom-tag">javascript</a>
+                        </div>
+                        <p class="small text-muted mb-2">
+                            For questions about programming in ECMAScript (JavaScript/JS) and its
+                            dialects/implementations (excluding ActionScript).
+                        </p>
+                        <div class="small text-muted">
+                            <span>2,456,789 questions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка тега 2 -->
+                <div class="col-md-4 mb-3">
+                    <div class="border rounded p-3">
+                        <div class="mb-2">
+                            <a href="/questions/tagged/python" class="custom-tag">python</a>
+                        </div>
+                        <p class="small text-muted mb-2">
+                            Python is a multi-paradigm, dynamically typed, multi-purpose programming language.
+                        </p>
+                        <div class="small text-muted">
+                            <span>2,123,456 questions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка тега 3 -->
+                <div class="col-md-4 mb-3">
+                    <div class="border rounded p-3">
+                        <div class="mb-2">
+                            <a href="/questions/tagged/java" class="custom-tag">java</a>
+                        </div>
+                        <p class="small text-muted mb-2">
+                            Java is a high-level, class-based, object-oriented programming language designed to have as
+                            few implementation dependencies as possible.
+                        </p>
+                        <div class="small text-muted">
+                            <span>1,987,654 questions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка тега 4 -->
+                <div class="col-md-4 mb-3">
+                    <div class="border rounded p-3">
+                        <div class="mb-2">
+                            <a href="/questions/tagged/c#" class="custom-tag">c#</a>
+                        </div>
+                        <p class="small text-muted mb-2">
+                            C# is a high-level, statically typed, multi-paradigm programming language developed by
+                            Microsoft.
+                        </p>
+                        <div class="small text-muted">
+                            <span>1,654,321 questions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка тега 5 -->
+                <div class="col-md-4 mb-3">
+                    <div class="border rounded p-3">
+                        <div class="mb-2">
+                            <a href="/questions/tagged/php" class="custom-tag">php</a>
+                        </div>
+                        <p class="small text-muted mb-2">
+                            PHP is a widely-used, open source scripting language especially suited for web development.
+                        </p>
+                        <div class="small text-muted">
+                            <span>1,456,789 questions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка тега 6 -->
+                <div class="col-md-4 mb-3">
+                    <div class="border rounded p-3">
+                        <div class="mb-2">
+                            <a href="/questions/tagged/android" class="custom-tag">android</a>
+                        </div>
+                        <p class="small text-muted mb-2">
+                            Android is Google's mobile operating system, used for programming or developing digital
+                            devices.
+                        </p>
+                        <div class="small text-muted">
+                            <span>1,398,765 questions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Пагинация -->
+            <nav aria-label="Page navigation" class="mt-4">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1">Previous</a>
+                    </li>
+                    <li class="page-item active">
+                        <a class="page-link" href="#">1</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">2</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">3</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">Next</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Здесь footer -->
+    <div id="footer-placeholder" class="mt-5"></div>
+
+</div>
+
+<!-- JS файлы: sidebar, header, footer -->
+<script type="text/javascript" src="/js/sidebar.js"></script>
+<script type="text/javascript" src="/js/header.js"></script>
+<script type="text/javascript" src="/js/footer.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Questions - StackOver</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/questions.css">
+</head>
+
+<body>
+
+<header class="border-bottom">
+    <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <img src="/images/logo_black.svg" alt="StackOver" height="30">
+            </a>
+
+            <form class="d-flex flex-grow-1 mx-4">
+                <input class="form-control"
+                       type="search"
+                       placeholder="Search...">
+            </form>
+
+            <button class="btn btn-outline-secondary me-2">
+                Log in
+            </button>
+
+            <button class="btn btn-primary">
+                Sign up
+            </button>
+
+        </div>
+    </nav>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <aside class="col-md-2 border-end min-vh-100 p-3">
+            <nav class="nav flex-column">
+
+                <a class="nav-link text-dark" href="#">
+                    Home
+                </a>
+
+                <a class="nav-link active" href="/questions">
+                    Questions
+                </a>
+
+                <a class="nav-link text-dark" href="#">
+                    Tags
+                </a>
+
+                <a class="nav-link text-dark" href="#">
+                    Users
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="col-md-10 p-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+
+                <h1>Questions</h1>
+
+                <button class="btn btn-primary">
+                    Ask Question
+                </button>
+
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center border-bottom pb-3">
+
+                <span>
+                    2,345 questions
+                </span>
+
+                <div class="btn-group">
+
+                    <button class="btn btn-outline-secondary active">
+                        Newest
+                    </button>
+
+                    <button class="btn btn-outline-secondary">
+                        Active
+                    </button>
+
+                    <button class="btn btn-outline-secondary">
+                        More
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="question py-4 border-bottom">
+
+                <div class="row">
+
+                    <div class="col-md-2 text-end text-secondary">
+
+                        <div>
+                            12 votes
+                        </div>
+
+                        <div>
+                            3 answers
+                        </div>
+
+                        <div>
+                            124 views
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-10">
+
+                        <h5>
+                            <a href="#" class="text-decoration-none">
+                                How to configure Spring Boot with PostgreSQL?
+                            </a>
+                        </h5>
+
+                        <p class="text-secondary">
+                            I'm trying to connect my Spring Boot application
+                            to PostgreSQL using Docker. What is the correct
+                            configuration?
+                        </p>
+
+                        <div class="mb-2">
+
+                            <span class="badge text-bg-secondary">
+                                java
+                            </span>
+
+                            <span class="badge text-bg-secondary">
+                                spring-boot
+                            </span>
+
+                            <span class="badge text-bg-secondary">
+                                postgresql
+                            </span>
+
+                            <span class="badge text-bg-secondary">
+                                docker
+                            </span>
+
+                        </div>
+
+                        <small class="text-secondary">
+                            asked 2 hours ago by
+                            <a href="#">user123</a>
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="question py-4 border-bottom">
+
+                <div class="row">
+
+                    <div class="col-md-2 text-end text-secondary">
+
+                        <div>
+                            8 votes
+                        </div>
+
+                        <div>
+                            1 answer
+                        </div>
+
+                        <div>
+                            56 views
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-10">
+
+                        <h5>
+                            <a href="#" class="text-decoration-none">
+                                What is the difference between JPA and Hibernate?
+                            </a>
+                        </h5>
+
+                        <p class="text-secondary">
+                            Can someone explain the main differences between
+                            JPA and Hibernate and when each one should be used?
+                        </p>
+
+                        <div class="mb-2">
+
+                            <span class="badge text-bg-secondary">
+                                java
+                            </span>
+
+                            <span class="badge text-bg-secondary">
+                                jpa
+                            </span>
+
+                            <span class="badge text-bg-secondary">
+                                hibernate
+                            </span>
+
+                        </div>
+
+                        <small class="text-secondary">
+                            asked 5 hours ago by
+                            <a href="#">developer</a>
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+</div>
+
+<footer class="border-top mt-5 p-4 bg-light">
+    <div class="container text-center">
+
+        <img src="/images/logo.svg"
+             alt="StackOver"
+             height="25">
+
+        <p class="text-secondary mt-2 mb-0">
+            StackOver - Questions and Answers
+        </p>
+
+    </div>
+</footer>
+
+<script src="/js/header.js"></script>
+<script src="/js/sidebar.js"></script>
+<script src="/js/footer.js"></script>
+
+</body>
+</html>
+
