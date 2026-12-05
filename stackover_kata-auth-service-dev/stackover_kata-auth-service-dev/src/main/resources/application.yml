@@ -1,0 +1,43 @@
+server:
+  port: 8180
+
+spring:
+  cloud:
+    config:
+      enabled: false
+  application:
+    name: stackover-auth-service
+  profiles:
+    active: local
+
+  jwt:
+    secret-key: default-dev-key-change-me-min-32-chars
+    access.expiration: 900000
+    refresh.expiration: 604800000
+    refresh:
+      expiration: 7d
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        order_inserts: true
+        enable_lazy_load_no_trans: true
+        dialect: org.hibernate.dialect.PostgreSQL95Dialect
+        jdbc:
+          lob:
+            non_contextual_creation: true
+          batch_size: 20
+        generate_statistics: false
+    show-sql: true
+    database: postgresql
+  datasource:
+    driver-class-name: org.postgresql.Driver
+  liquibase:
+    enabled: false
+    change-log: db/changelog/db.changelog-master.xml
+
+feign:
+  circuitbreaker:
+    enabled: true

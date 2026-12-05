@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: ${DB_BASE}://${DB_SERVER}:${DB_PORT}/${DB_NAME}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: ${HIBERNATE_DDL}
+  jwt:
+    secret-key: ${JWT_SECRET_KEY:default-dev-key-change-me-min-32-chars}
